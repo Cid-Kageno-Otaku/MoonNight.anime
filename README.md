@@ -35,3 +35,9 @@ This is the first native UI foundation, not a feature-complete mobile client yet
 ## Trademark and brand
 
 The MIT License covers the source code, not the project's name, logo, icons, or other branding. See [TRADEMARKS.md](TRADEMARKS.md) for the rules on attribution, forks, and brand use.
+
+## Related project
+
+**Website and main platform:** [Anime-night](https://github.com/Cid-Kageno-Otaku/Anime-night)
+
+The website and platform backend are maintained in a separate repository. Visit it for the web application, community platform and backend development.
