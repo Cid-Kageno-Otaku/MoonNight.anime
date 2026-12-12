@@ -31,3 +31,7 @@ This is the first native UI foundation, not a feature-complete mobile client yet
 - Package: `anime.moonnight.app`
 - Version: `0.1.0`
 - Stack: Kotlin, Jetpack Compose, Material 3
+
+## Trademark and brand
+
+The MIT License covers the source code, not the project's name, logo, icons, or other branding. See [TRADEMARKS.md](TRADEMARKS.md) for the rules on attribution, forks, and brand use.
